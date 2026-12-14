@@ -17,7 +17,6 @@ function generateRandomHex() {
 
     for (let i = 0; i < 6; i++) {
         hex += chars[Math.floor(Math.random() * 16)];
-        console.log(hex) // log
     }
     return hex;
 }
@@ -96,13 +95,10 @@ function generateNewPalette(params) {
     renderPalette();
 }
 
-// ========= EVENTOS E INICIALIZAR ========== //
-document.addEventListener('keydown', (e) => {
-    if (e.code === 'Space' && e.target === document.body) {
-        e.preventDefault();
-        generateNewPalette();
-    }
-});
+btnGenerate.addEventListener('click', (e) => {
+    e.preventDefault();
+    generateNewPalette();
+})
 
 // Primer inicializado
 renderPalette()
