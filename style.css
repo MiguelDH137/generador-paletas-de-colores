@@ -34,6 +34,7 @@ body {
     grid-template-columns: repeat(5, 1fr);
     gap: 0;
     margin: 10px;
+    border: 2px solid #B33E1A;
 }
 
 .color {
@@ -65,10 +66,12 @@ body {
 .lock-btn {
     position: absolute;
     top: 1rem;
+    left: 1rem;
+    display: grid;
+    place-items: center;
     background: rgba(0, 0, 0, 0.3);
     border: none;
     color: #ffffff;
-    font-size: 1.2rem;
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -77,13 +80,24 @@ body {
     transition: opacity 0.2s;
 }
 
+.lock-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
 .color:hover .lock-btn {
     opacity: 1;
 }
 
 .lock-btn.locked {
+    left: auto;
+    right: 1rem;
     opacity: 1;
-    background: rgba(255, 255, 255, 0.25);
 }
 
 #button-container {
@@ -118,6 +132,7 @@ body {
     left: 50%;
     transform: translateX(-50%) translateY(100px);
     background: #2d2d44;
+    color: #ffffff;
     padding: 1rem 2rem;
     border-radius: 10px;
     font-weight: 600;
@@ -129,6 +144,26 @@ body {
 .toast.show {
     transform: translateX(-50%) translateY(0);
     opacity: 1;
+}
+
+footer {
+    width: 100%;
+    width: 100%;
+    padding: 15px 0;
+    margin-top: 15px;
+    text-align: center;
+    color: #ea6207;
+    border-top: 2px solid #B33E1A;
+}
+
+footer a {
+    text-decoration: none;
+    color: #ea6207;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffffff;
 }
 
 /* Responsive */

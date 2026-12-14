@@ -62,8 +62,10 @@ function renderPalette() {
 
         // boton candado
         const lockBtn = document.createElement('button');
-        lockBtn.className = 'lock-btn' + (color.locked ? 'locked' : '');
-        lockBtn.textContent = color.locked ? '🔒' : '🔓';
+        lockBtn.className = 'lock-btn' + (color.locked ? ' locked' : '');
+        lockBtn.innerHTML = color.locked
+            ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"></path></svg>'
+            : '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 7.5-2M12 14v3"></path></svg>';
         lockBtn.addEventListener('click', (e) => {
             e.stopPropagation(); // evita que se dispare el "copiar"
             colors[index].locked = !colors[index].locked;
