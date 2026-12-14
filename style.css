@@ -9,8 +9,8 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background: #1a1a2e;
-    color: #ffffff;
+    background: #000001;
+    color: #ea6207;
 }
 
 #header-section {
@@ -97,8 +97,8 @@ body {
     font-weight: 600;
     border: none;
     border-radius: 12px;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    color: #ffffff;
+    background: #ea6207;
+    color: #000001;
     cursor: pointer;
     transition: transform 0.2s, box-shadow 0.2s;
 }
